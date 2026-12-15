@@ -1,0 +1,86 @@
+[
+ {
+  "code": "g8p02id",
+  "lang": "id",
+  "slug": "ukuran-video-shopee-affiliate",
+  "cat": 26,
+  "author": 3,
+  "slot": "2026-12-17 15:00:00",
+  "h1": "Ukuran Video Shopee Affiliate (Shopee Video): Rasio, Durasi, dan Batas File",
+  "seo": "Ukuran Video Shopee Affiliate: 3–60 Detik, 6 Produk",
+  "desc": "Ukuran video Shopee Affiliate (Shopee Video): durasi 3–60 detik, rasio 9:16, maks 6 produk, beda dengan video listing 30 MB. Dicek 16 Desember 2026.",
+  "kw": "ukuran video shopee affiliate",
+  "feat": "ukuran-video-shopee-affiliate.webp",
+  "pair": "g8p02",
+  "body_file": "g8p02id-body-final.html",
+  "body_md5": "7ec39f513e7a2a94e90835fe9245df3f",
+  "body_len": 17321,
+  "media": [
+   {
+    "file": "ukuran-video-shopee-affiliate.webp",
+    "alt": "Ukuran Video Shopee Affiliate (Shopee Video): Rasio, Durasi, dan Batas File",
+    "role": "featured",
+    "md5": "a49eaed7d6d4735ba05c0d3cb09b5012",
+    "len": 35222
+   },
+   {
+    "file": "ukuran-video-shopee-affiliate-tabel-resmi.webp",
+    "alt": "Infografis ukuran video Shopee Affiliate: durasi 3 sampai 60 detik, rasio 9:16, maksimal 6 produk per video",
+    "role": "isi",
+    "md5": "f584fb2ed1394548430d865fef53dc81",
+    "len": 114190
+   },
+   {
+    "file": "ukuran-video-shopee-affiliate-target-aman.webp",
+    "alt": "Infografis target aman video Shopee Affiliate: 1.080 x 1.920, 20 sampai 30 detik, MP4",
+    "role": "isi",
+    "md5": "0e6b07b9d952c698b990422ae63e6a8e",
+    "len": 126940
+   }
+  ],
+  "date_old": "Diterbitkan Desember 2026",
+  "date_new": "Diterbitkan 17 Desember 2026"
+ },
+ {
+  "code": "g8p02",
+  "lang": "en",
+  "slug": "shopee-affiliate-video-size",
+  "cat": 47,
+  "author": 2,
+  "slot": "2026-12-17 18:00:00",
+  "h1": "Shopee Affiliate Video Size: Ratio, Duration, and File Limits",
+  "seo": "Shopee Affiliate Video Size: 3–60 Seconds, 6 Products",
+  "desc": "Shopee Affiliate video size (Shopee Video): 3–60 seconds, 9:16 ratio, up to 6 products, and how it differs from the 30 MB listing video. Checked 16 Dec 2026.",
+  "kw": "shopee affiliate video size",
+  "feat": "shopee-affiliate-video-size.webp",
+  "pair": "g8p02id",
+  "body_file": "g8p02-body-final.html",
+  "body_md5": "3d174c15657fc00bd989736571c9b5c3",
+  "body_len": 17218,
+  "media": [
+   {
+    "file": "shopee-affiliate-video-size.webp",
+    "alt": "Shopee Affiliate Video Size: Ratio, Duration, and File Limits",
+    "role": "featured",
+    "md5": "9c4c8d1313bd30516f9bca9a85ed0477",
+    "len": 35190
+   },
+   {
+    "file": "shopee-affiliate-video-size-official-table.webp",
+    "alt": "Infographic of official Shopee Affiliate video size: 3 to 60 seconds, 9:16 ratio, up to 6 products per video",
+    "role": "isi",
+    "md5": "68c6f980da4b6ab152c220cba05d7247",
+    "len": 104732
+   },
+   {
+    "file": "shopee-affiliate-video-size-safe-target.webp",
+    "alt": "Infographic of the safe export target for Shopee Affiliate video: 1,080 x 1,920, 20 to 30 seconds, MP4",
+    "role": "isi",
+    "md5": "cdc3bb12389f2c12ad7f3927654f2899",
+    "len": 117024
+   }
+  ],
+  "date_old": "Published December 2026",
+  "date_new": "Published 17 December 2026"
+ }
+]
